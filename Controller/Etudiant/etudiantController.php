@@ -53,7 +53,7 @@ class EtudiantController {
             echo "Aucun étudiant pour le moment.\n";
             return;
         }
-        
+        // ajout formatage tableau avec printf
         printf("%-5s %-20s %-20s %-30s\n", "ID", "NOM", "PRÉNOM", "EMAIL");
         separateur();
         
