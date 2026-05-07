@@ -1,0 +1,35 @@
+{
+    "etudiants": [
+        {
+            "id": 1,
+            "nom": "ardo",
+            "prenom": "ndiaye",
+            "email": "ardondiaye@gmail.com"
+        },
+        {
+            "id": 2,
+            "nom": "ba",
+            "prenom": "meth",
+            "email": "fbhufy@gmail.com"
+        },
+        {
+            "id": 3,
+            "nom": "ka",
+            "prenom": "fatou",
+            "email": "dzgdzhubaz@gmail.com"
+        },
+        {
+            "id": 4,
+            "nom": "diouf",
+            "prenom": "modou",
+            "email": "dbzyzlui"
+        }
+    ],
+    "formations": [
+        {
+            "id": 1,
+            "titre": "js",
+            "description": "dcbuivhfleuheuesdjfbu\u00e8gir"
+        }
+    ]
+}
