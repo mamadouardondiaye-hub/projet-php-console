@@ -72,7 +72,7 @@ class EtudiantController {
             afficherErreur("Aucun étudiant à modifier !");
             return;
         }
-        
+        // ajout conservation valeur vide
         $this->lister();
         
         echo "\nEntrez l'ID de l'étudiant à modifier : ";
