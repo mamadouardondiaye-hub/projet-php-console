@@ -16,4 +16,5 @@ function afficherSucces($message) {
 function separateur() {
     echo "----------------------------------------\n";
 }
+// outils de séparateur
 ?>
