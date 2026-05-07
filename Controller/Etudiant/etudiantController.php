@@ -43,6 +43,7 @@ class EtudiantController {
         }
     }
     // ajout génération automatique ID
+    // lister etudiant
     public function lister() {
         afficherTitre("LISTE DES ÉTUDIANTS");
         
