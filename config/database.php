@@ -22,7 +22,7 @@ function lireDonnees() {
     
     return $donnees;
 }
-
+// sauvegarde sauvegarderDonnees
 function sauvegarderDonnees($donnees) {
     global $fichierData;
     
