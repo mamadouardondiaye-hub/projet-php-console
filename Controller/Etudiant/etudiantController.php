@@ -20,7 +20,7 @@ class EtudiantController {
         
         echo "Email : ";
         $email = trim(fgets(STDIN));
-        
+        // ajout validation champs obligatoire
         if ($nom == "") {
             afficherErreur("Le nom est obligatoire !");
             return;
