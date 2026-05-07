@@ -42,7 +42,7 @@ class EtudiantController {
             afficherErreur("Cet email existe déjà !");
         }
     }
-    
+    // ajout génération automatique ID
     public function lister() {
         afficherTitre("LISTE DES ÉTUDIANTS");
         
