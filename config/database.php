@@ -1,6 +1,6 @@
 <?php
 $fichierData = __DIR__ . '/../Data/data.json';  // ← SEUL CHANGEMENT : le chemin
-
+// lire données
 function lireDonnees() {
     global $fichierData;
     
