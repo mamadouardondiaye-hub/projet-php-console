@@ -8,7 +8,7 @@ class EtudiantController {
     public function __construct() {
         $this->model = new EtudiantModel();
     }
-    
+    // fonction ajouter etudiant
     public function ajouter() {
         afficherTitre("AJOUTER UN ÉTUDIANT");
         
