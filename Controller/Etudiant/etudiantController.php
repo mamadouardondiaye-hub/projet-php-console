@@ -64,7 +64,7 @@ class EtudiantController {
         
         echo "\nTotal : " . count($etudiants) . " étudiant(s)\n";
     }
-    
+    // modifier etudiant
     public function modifier() {
         afficherTitre("MODIFIER UN ÉTUDIANT");
         
