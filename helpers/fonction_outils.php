@@ -4,7 +4,7 @@ function afficherTitre($titre) {
     echo "  $titre\n";
     echo "=========================================\n";
 }
-
+// ajout de afficher afficherTitre
 function afficherErreur($message) {
     echo "\n ERREUR : $message\n";
 }
