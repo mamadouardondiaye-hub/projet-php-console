@@ -115,7 +115,7 @@ class EtudiantController {
         
         echo "\nEntrez l'ID de l'étudiant à supprimer : ";
         $id = (int)trim(fgets(STDIN));
-        
+        // confirmation de suppression
         echo "Confirmer la suppression ? (oui/non) : ";
         $confirmation = trim(fgets(STDIN));
         
