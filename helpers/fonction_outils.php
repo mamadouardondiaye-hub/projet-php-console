@@ -5,10 +5,10 @@ function afficherTitre($titre) {
     echo "=========================================\n";
 }
 // ajout de afficher afficherTitre
-function afficherErreur($message) {
+function afficherErreur($message) { 
     echo "\n ERREUR : $message\n";
 }
-
+// afficherErreur
 function afficherSucces($message) {
     echo "\n SUCCÈS : $message\n";
 }
