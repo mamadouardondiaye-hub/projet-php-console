@@ -102,7 +102,7 @@ class EtudiantController {
             afficherErreur("Erreur lors de la modification !");
         }
     }
-    
+    // supprimer etudiant
     public function supprimer() {
         afficherTitre("SUPPRIMER UN ÉTUDIANT");
         
