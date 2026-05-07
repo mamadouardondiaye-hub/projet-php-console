@@ -30,7 +30,7 @@ class EtudiantController {
             afficherErreur("Le prénom est obligatoire !");
             return;
         }
-        
+        // vérification email unique
         if ($email == "") {
             afficherErreur("L'email est obligatoire !");
             return;
