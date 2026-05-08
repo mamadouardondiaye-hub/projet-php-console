@@ -17,7 +17,7 @@ class FormationController {
         
         echo "Description (optionnelle) : ";
         $description = trim(fgets(STDIN));
-        
+        // ajout validation
         if ($titre == "") {
             afficherErreur("Le titre est obligatoire !");
             return;
