@@ -25,6 +25,7 @@ while (true) {
         $admin = new AdminController();
         $admin->menu();
     }
+    // ajout du menu etudiant
     elseif ($choix == "2") {
         $formationCtrl = new FormationController();
         
