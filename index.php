@@ -20,7 +20,7 @@ while (true) {
     echo "\nVotre choix : ";
     
     $choix = trim(fgets(STDIN));
-    
+    // ajout menu gestionnaire
     if ($choix == "1") {
         $admin = new AdminController();
         $admin->menu();
