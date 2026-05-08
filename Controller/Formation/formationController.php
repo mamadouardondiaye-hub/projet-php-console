@@ -51,7 +51,7 @@ class FormationController {
         
         echo "\nTotal : " . count($formations) . " formation(s)\n";
     }
-    
+    // fonction consulter
     public function consulter() {
         afficherTitre("FORMATIONS DISPONIBLES");
         
