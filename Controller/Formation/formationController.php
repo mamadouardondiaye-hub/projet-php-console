@@ -112,7 +112,7 @@ class FormationController {
             afficherErreur("Erreur lors de la modification !");
         }
     }
-    
+    // fonction supprimer
     public function supprimer() {
         afficherTitre("SUPPRIMER UNE FORMATION");
         
