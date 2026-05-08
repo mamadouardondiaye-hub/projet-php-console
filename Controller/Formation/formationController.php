@@ -27,7 +27,7 @@ class FormationController {
             afficherSucces("La formation \"$titre\" a été créée !");
         }
     }
-    
+    // lister formation
     public function lister() {
         afficherTitre("LISTE DES FORMATIONS");
         
