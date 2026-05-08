@@ -8,7 +8,7 @@ class FormationController {
     public function __construct() {
         $this->model = new FormationModel();
     }
-    
+    // créer formation
     public function creer() {
         afficherTitre("CRÉER UNE FORMATION");
         
