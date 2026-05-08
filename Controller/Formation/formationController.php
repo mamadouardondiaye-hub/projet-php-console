@@ -40,7 +40,7 @@ class FormationController {
         
         printf("%-5s %-30s %-40s\n", "ID", "TITRE", "DESCRIPTION");
         separateur();
-        
+        // afficher description
         foreach ($formations as $f) {
             $description = $f['description'];
             if ($description == "") {
