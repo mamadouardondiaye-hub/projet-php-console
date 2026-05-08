@@ -77,7 +77,7 @@ class FormationController {
         
         echo "\nTotal : " . count($formations) . " formation(s) disponible(s)\n";
     }
-    
+    // fonction modifier
     public function modifier() {
         afficherTitre("MODIFIER UNE FORMATION");
         
