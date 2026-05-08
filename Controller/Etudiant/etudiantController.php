@@ -8,7 +8,7 @@ class EtudiantController {
     public function __construct() {
         $this->model = new EtudiantModel();
     }
-    
+    // fonction ajouter etudiant
     public function ajouter() {
         afficherTitre("AJOUTER UN ÉTUDIANT");
         
@@ -20,7 +20,7 @@ class EtudiantController {
         
         echo "Email : ";
         $email = trim(fgets(STDIN));
-        
+        // ajout validation champs obligatoire
         if ($nom == "") {
             afficherErreur("Le nom est obligatoire !");
             return;
@@ -30,7 +30,7 @@ class EtudiantController {
             afficherErreur("Le prénom est obligatoire !");
             return;
         }
-        
+        // vérification email unique
         if ($email == "") {
             afficherErreur("L'email est obligatoire !");
             return;
@@ -42,7 +42,8 @@ class EtudiantController {
             afficherErreur("Cet email existe déjà !");
         }
     }
-    
+    // ajout génération automatique ID
+    // lister etudiant
     public function lister() {
         afficherTitre("LISTE DES ÉTUDIANTS");
         
@@ -52,7 +53,7 @@ class EtudiantController {
             echo "Aucun étudiant pour le moment.\n";
             return;
         }
-        
+        // ajout formatage tableau avec printf
         printf("%-5s %-20s %-20s %-30s\n", "ID", "NOM", "PRÉNOM", "EMAIL");
         separateur();
         
@@ -63,7 +64,7 @@ class EtudiantController {
         
         echo "\nTotal : " . count($etudiants) . " étudiant(s)\n";
     }
-    
+    // modifier etudiant
     public function modifier() {
         afficherTitre("MODIFIER UN ÉTUDIANT");
         
@@ -71,7 +72,7 @@ class EtudiantController {
             afficherErreur("Aucun étudiant à modifier !");
             return;
         }
-        
+        // ajout conservation valeur vide
         $this->lister();
         
         echo "\nEntrez l'ID de l'étudiant à modifier : ";
@@ -101,7 +102,7 @@ class EtudiantController {
             afficherErreur("Erreur lors de la modification !");
         }
     }
-    
+    // supprimer etudiant
     public function supprimer() {
         afficherTitre("SUPPRIMER UN ÉTUDIANT");
         
@@ -114,7 +115,7 @@ class EtudiantController {
         
         echo "\nEntrez l'ID de l'étudiant à supprimer : ";
         $id = (int)trim(fgets(STDIN));
-        
+        // confirmation de suppression
         echo "Confirmer la suppression ? (oui/non) : ";
         $confirmation = trim(fgets(STDIN));
         
