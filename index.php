@@ -2,7 +2,7 @@
 require_once __DIR__ . '/Controller/Admin/adminController.php';
 require_once __DIR__ . '/Controller/Formation/formationController.php';
 require_once __DIR__ . '/helpers/fonction_outils.php';
-
+// création du menu principal
 echo "\n";
 echo "=========================================\n";
 echo "   BIENVENUE DANS L'APPLICATION\n";
@@ -20,11 +20,12 @@ while (true) {
     echo "\nVotre choix : ";
     
     $choix = trim(fgets(STDIN));
-    
+    // ajout menu gestionnaire
     if ($choix == "1") {
         $admin = new AdminController();
         $admin->menu();
     }
+    // ajout du menu etudiant
     elseif ($choix == "2") {
         $formationCtrl = new FormationController();
         

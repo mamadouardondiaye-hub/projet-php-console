@@ -8,7 +8,7 @@ class FormationController {
     public function __construct() {
         $this->model = new FormationModel();
     }
-    
+    // créer formation
     public function creer() {
         afficherTitre("CRÉER UNE FORMATION");
         
@@ -17,7 +17,7 @@ class FormationController {
         
         echo "Description (optionnelle) : ";
         $description = trim(fgets(STDIN));
-        
+        // ajout validation
         if ($titre == "") {
             afficherErreur("Le titre est obligatoire !");
             return;
@@ -27,7 +27,7 @@ class FormationController {
             afficherSucces("La formation \"$titre\" a été créée !");
         }
     }
-    
+    // lister formation
     public function lister() {
         afficherTitre("LISTE DES FORMATIONS");
         
@@ -40,7 +40,7 @@ class FormationController {
         
         printf("%-5s %-30s %-40s\n", "ID", "TITRE", "DESCRIPTION");
         separateur();
-        
+        // afficher description
         foreach ($formations as $f) {
             $description = $f['description'];
             if ($description == "") {
@@ -51,7 +51,7 @@ class FormationController {
         
         echo "\nTotal : " . count($formations) . " formation(s)\n";
     }
-    
+    // fonction consulter
     public function consulter() {
         afficherTitre("FORMATIONS DISPONIBLES");
         
@@ -77,7 +77,7 @@ class FormationController {
         
         echo "\nTotal : " . count($formations) . " formation(s) disponible(s)\n";
     }
-    
+    // fonction modifier
     public function modifier() {
         afficherTitre("MODIFIER UNE FORMATION");
         
@@ -112,7 +112,7 @@ class FormationController {
             afficherErreur("Erreur lors de la modification !");
         }
     }
-    
+    // fonction supprimer
     public function supprimer() {
         afficherTitre("SUPPRIMER UNE FORMATION");
         
